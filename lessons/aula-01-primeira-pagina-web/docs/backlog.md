@@ -1,28 +1,27 @@
 # Backlog inicial
 
-> Este é um exemplo inicial. A equipe deve adaptar as histórias ao problema escolhido e manter a ordem de prioridade.
+> Projeto: Conectando Ideias
 
 ## P1 — Entender a proposta
 
-**Como** visitante, **quero** compreender a proposta **para** saber qual problema o projeto pretende resolver.
+*Como* visitante, *quero* entender a proposta do projeto *para* saber como ideias podem se transformar em soluções usando tecnologia.
 
-**Critério observável:** título e descrição aparecem sem erros na página.
+*Critério observável:* o título e a descrição aparecem corretamente na página.
 
-## P2 — Registrar interesse
+## P2 — Demonstrar interesse
 
-**Como** visitante, **quero** marcar interesse **para** indicar que a proposta é relevante para mim.
+*Como* visitante, *quero* demonstrar interesse pela proposta *para* indicar que gostaria de saber mais sobre a ideia.
 
-**Critério observável:** o botão produz uma confirmação visível.
+*Critério observável:* ao clicar no botão, uma confirmação aparece na página.
 
-## P3 — Receber retorno da ação
+## P3 — Confirmar a interação
 
-**Como** visitante, **quero** visualizar uma mensagem **para** saber que meu clique foi reconhecido.
+*Como* visitante, *quero* receber uma confirmação após clicar no botão *para* saber que minha interação foi registrada.
 
-**Critério observável:** o texto de status muda após o clique.
+*Critério observável:* o texto de status muda após o clique.
 
 ## Ideias para depois
 
-- [ ] ________________________________________________________________
-- [ ] ________________________________________________________________
-- [ ] ________________________________________________________________
-
+- [ ] Adicionar uma seção explicando melhor a proposta.
+- [ ] Permitir que o visitante deixe uma sugestão.
+- [ ] Criar uma forma de visualizar as ideias registradas.
