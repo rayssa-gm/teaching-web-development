@@ -2,8 +2,8 @@
   <article class="project-card">
     <p class="label">Desafio inicial</p>
     <h2>Problema observado</h2>
-    <p>Como tornar as informações do projeto mais claras para a comunidade?</p>
-    <button type="button">Marcar interesse</button>
+    <p>Como facilitar o acesso aos projetos desenvolvidos pelos estudantes?</p>
+    <button type="button">Conhecer projeto</button>
   </article>
 </template>
 
