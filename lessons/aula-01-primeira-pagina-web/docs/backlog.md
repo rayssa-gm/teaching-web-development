@@ -25,3 +25,4 @@
 - [ ] Adicionar uma seção explicando melhor a proposta.
 - [ ] Permitir que o visitante deixe uma sugestão.
 - [ ] Criar uma forma de visualizar as ideias registradas.
+

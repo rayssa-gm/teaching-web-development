@@ -66,21 +66,25 @@ git log -1 --oneline
 
 ## Definição de pronto
 
-- [ ] página aberta por HTTP usando npm/npx ou Python;
-- [ ] HTML, CSS e JavaScript em arquivos separados;
-- [ ] estilo aplicado;
-- [ ] clique alterando o DOM;
-- [ ] requisições visíveis no Network;
-- [ ] Console sem erros;
-- [ ] mapa de pré-requisitos preenchido;
-- [ ] três histórias priorizadas no backlog;
-- [ ] primeiro commit visível em `git log -1 --oneline`.
+- [X] página aberta por HTTP usando npm/npx ou Python;
+- [X] HTML, CSS e JavaScript em arquivos separados;
+- [X] estilo aplicado;
+- [X] clique alterando o DOM;
+- [X] requisições visíveis no Network;
+- [X] Console sem erros;
+- [X] mapa de pré-requisitos preenchido;
+- [X] três histórias priorizadas no backlog;
+- [X] primeiro commit visível em `git log -1 --oneline`.
 
 ## Ticket de saída
 
 Responda em até quatro linhas:
 
 1. Quem iniciou a requisição e quem respondeu?
+O navegador iniciou a requisição e o servidor local respondeu enviando os arquivos da página.
 2. Qual é a diferença entre o arquivo HTML e o DOM observado no navegador?
+O HTML é o arquivo original, enquanto o DOM é a estrutura da página que o navegador criou e pode modificar durante a interação.
 3. Qual evidência prova que a equipe concluiu o primeiro incremento?
+O commit 87f32a1 feat: cria primeira pagina web interativa, exibido pelo git log, comprova o primeiro incremento.
 4. Qual rota de execução a dupla utilizou: npm/npx ou Python?
+Utilizei Python com py -m http.server 8000.

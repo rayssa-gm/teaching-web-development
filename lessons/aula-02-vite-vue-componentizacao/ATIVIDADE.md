@@ -165,9 +165,13 @@ git log -1 --oneline
 Responda individualmente em até quatro linhas:
 
 1. Qual ferramenta é o framework e qual organiza o ambiente de desenvolvimento?
+Vite organiza o ambiente de desenvolvimento e Vue é o framework usado para construir a interface.
 2. Por que `AppHeader.vue` é um componente, e não apenas “mais um arquivo”?
+AppHeader.vue é um componente porque reúne uma parte específica da interface e sua responsabilidade em um arquivo próprio.
 3. Qual evidência mostra que o protótipo foi realmente componentizado?
+A existência de AppHeader.vue, ProjectCard.vue e AppFooter.vue, importados e usados em App.vue, mostra que o protótipo foi componentizado.
 4. Qual rota a dupla utilizou e qual limitação ela possui?
+Utilizei a Rota A - npm, que permite recompilação, HMR e validação com npm run build.
 
 ## Próxima aula
 
