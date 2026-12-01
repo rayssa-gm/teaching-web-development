@@ -1,9 +1,29 @@
+<script setup>
+import { ref } from 'vue'
+
+defineProps({
+  titulo: { type: String, required: true },
+  descricao: { type: String, required: true }
+})
+
+const emit = defineEmits(['interesse'])
+const interessado = ref(false)
+
+function marcarInteresse() {
+  if (interessado.value) return
+  interessado.value = true
+  emit('interesse')
+}
+</script>
+
 <template>
   <article class="project-card">
     <p class="label">Desafio inicial</p>
-    <h2>Problema observado</h2>
-    <p>Como facilitar o acesso aos projetos desenvolvidos pelos estudantes?</p>
-    <button type="button">Conhecer projeto</button>
+    <h3>{{ titulo }}</h3>
+    <p>{{ descricao }}</p>
+    <button type="button" :disabled="interessado" @click="marcarInteresse">
+      {{ interessado ? 'Interesse registrado' : 'Marcar interesse' }}
+    </button>
   </article>
 </template>
 
@@ -14,7 +34,7 @@
   border-left: 8px solid #1f8f3a;
 }
 
-.project-card h2 {
+.project-card h3 {
   margin: 0;
   color: #123d27;
 }
@@ -49,6 +69,9 @@ button:hover {
 button:focus-visible {
   outline: 3px solid #f3c623;
   outline-offset: 3px;
+}
+button:disabled {
+  background: #466152;
 }
 </style>
 

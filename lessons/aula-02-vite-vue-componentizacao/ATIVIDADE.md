@@ -8,7 +8,7 @@ Trabalhe em dupla. O objetivo é reconhecer responsabilidades, criar componentes
 
 Marque a opção usada pela dupla:
 
-- [ ] **Rota A — npm:** desenvolvimento completo, com recompilação e HMR;
+- [x] **Rota A — npm:** desenvolvimento completo, com recompilação e HMR;
 - [ ] **Rota B — Python:** visualização do build pronto em `dist/`.
 
 ### Rota A — npm
@@ -139,26 +139,30 @@ git log -1 --oneline
 
 ### Critérios comuns
 
-- [ ] aplicação aberta por HTTP, usando Vite ou Python;
-- [ ] três componentes filhos em arquivos `.vue`;
-- [ ] `App.vue` importando e usando os três;
-- [ ] pelo menos um texto personalizado em cada componente;
-- [ ] interface renderizada corretamente;
+- [x] aplicação aberta por HTTP, usando Vite ou Python;
+- [x] três componentes filhos em arquivos `.vue`;
+- [x] `App.vue` importando e usando os três;
+- [x] pelo menos um texto personalizado em cada componente;
+- [x] interface renderizada corretamente;
 - [ ] árvore de componentes explicável pela dupla;
-- [ ] Console sem erros;
-- [ ] commit local visível no histórico.
+- [x] Console sem erros;
+- [x] commit local visível no histórico.
 
 ### Evidência da rota npm
 
 - [ ] reconstrução iniciada a partir de `docs/App-monolitico.vue`;
-- [ ] HMR observado;
-- [ ] `npm run build` concluído sem erros.
+- [x] HMR observado;
+- [x] `npm run build` concluído sem erros.
 
 ### Evidência da rota Python
 
 - [ ] build de referência servido a partir de `dist/`;
 - [ ] diferença entre código-fonte e build explicada;
 - [ ] alteração no fonte validada posteriormente por uma máquina com npm ou apresentada ao professor para validação.
+
+### Registro da verificação técnica
+
+Em 1º de dezembro de 2026, a versão da Aula 2 publicada no commit `43025ae` foi verificada em uma cópia da atividade. Os três componentes apareceram no Chromium via Vite, o Console ficou sem erros durante o teste e uma alteração temporária no cabeçalho foi aplicada por HMR sem recarregar a página. O comando `npm run build` concluiu com sucesso. A reconstrução original e a explicação oral da dupla permanecem sem registro de verificação.
 
 ## 9. Ticket de saída
 
