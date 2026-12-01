@@ -1,0 +1,108 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4029 >>
+stream
+0.07 0.25 0.18 rg
+BT /F2 11 Tf 1 0 0 1 45 792 Tm (IFMA | Desenvolvimento de Sistemas Web | 2026.2) Tj ET
+BT /F2 22 Tf 1 0 0 1 45 762 Tm (Aula 05 - Laboratório Vivo) Tj ET
+BT /F1 11 Tf 1 0 0 1 45 736 Tm (Registro público do progresso da equipe | Relatório de 11/11/2026) Tj ET
+BT /F2 16 Tf 1 0 0 1 45 700 Tm (14 de 14 missões concluídas | 100/100 XP) Tj ET
+BT /F1 11 Tf 1 0 0 1 45 680 Tm (0 missões pendentes | Pontuação formativa) Tj ET
+0.10 0.13 0.12 rg
+BT /F2 10 Tf 1 0 0 1 45 644 Tm (Nº) Tj ET
+BT /F2 10 Tf 1 0 0 1 78 644 Tm (Missão) Tj ET
+BT /F2 10 Tf 1 0 0 1 418 644 Tm (Situação) Tj ET
+BT /F2 10 Tf 1 0 0 1 508 644 Tm (XP) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 621 Tm (01) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 621 Tm (Primeiro contato: execute o projeto) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 621 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 621 Tm (5/5) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 599 Tm (02) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 599 Tm (Encontre o caminho do estado) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 599 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 599 Tm (5/5) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 577 Tm (03) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 577 Tm (Dê identidade à aplicação) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 577 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 577 Tm (6/6) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 555 Tm (04) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 555 Tm (Oriente quem vai digitar) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 555 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 555 Tm (6/6) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 533 Tm (05) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 533 Tm (Valide o limite mínimo) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 533 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 533 Tm (12/12) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 511 Tm (06) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 511 Tm (Teste também o limite máximo) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 511 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 511 Tm (10/10) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 489 Tm (07) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 489 Tm (Um botão, duas renderizações) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 489 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 489 Tm (7/7) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 467 Tm (08) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 467 Tm (Melhore a mensagem de erro) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 467 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 467 Tm (7/7) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 445 Tm (09) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 445 Tm (Confirme a ação sem enganar o usuário) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 445 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 445 Tm (7/7) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 423 Tm (10) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 423 Tm (Visual compartilhado, contraste preservado) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 423 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 423 Tm (6/6) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 401 Tm (11) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 401 Tm (Teste espaços sem alterar o programa) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 401 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 401 Tm (8/8) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 379 Tm (12) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 379 Tm (Depure uma entrada inválida) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 379 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 379 Tm (8/8) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 357 Tm (13) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 357 Tm (Descubra o que não é compartilhado) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 357 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 357 Tm (8/8) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 335 Tm (14) Tj ET
+BT /F1 10 Tf 1 0 0 1 78 335 Tm (Explique a ponte Web / Mobile) Tj ET
+BT /F1 10 Tf 1 0 0 1 418 335 Tm (Concluída) Tj ET
+BT /F1 10 Tf 1 0 0 1 508 335 Tm (5/5) Tj ET
+BT /F2 12 Tf 1 0 0 1 45 284 Tm (Reflexões e evidências) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 264 Tm (O PDF original registra as duas reflexões como não respondidas.) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 246 Tm (O relatório foi enviado ao professor, conforme confirmação da estudante.) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 210 Tm (Este registro reproduz os resultados do relatório original e omite a identificação) Tj ET
+BT /F1 10 Tf 1 0 0 1 45 195 Tm (dos integrantes. A pontuação formativa não constitui nota oficial.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4536
+%%EOF
