@@ -1,21 +1,15 @@
-# Missão 04 — Notas técnicas
+# Missão 04 — Formulário de sugestões
 
-## Projeto analisado
+## Como funciona
 
-Projeto Integrador Web, em `lessons/aula-02-vite-vue-componentizacao`. O commit que contém este arquivo identifica a versão analisada.
+No Projeto Integrador Web, cada cartão recebe um título e uma descrição. Quando alguém marca interesse, o cartão avisa o `App.vue` e o botão fica desabilitado. Cada cartão pode ser marcado uma vez.
 
-- `ProjectCard.vue` recebe título e descrição, controla a marcação local e emite `interesse` uma vez por cartão.
-- `SuggestionForm.vue` recebe os dois campos, remove espaços externos e mostra erros associados aos campos. Quando a entrada é válida, emite `sugestao` com `{ titulo, descricao }` e limpa os campos.
-- `App.vue` recebe os eventos e mantém os totais de interesse e sugestão separados. O resumo da última sugestão é reiniciado ao recarregar.
+O formulário pede um título de 5 a 60 caracteres e uma descrição de 15 a 300. Antes de validar, ele tira os espaços do começo e do fim. Se houver erro, o campo mostra uma mensagem e mantém o texto digitado.
 
-## Verificação
+Quando os dois campos estão corretos, o formulário envia o evento `sugestao` e limpa os campos. O `App.vue` mostra a última sugestão e soma um ao total de sugestões. O botão **Limpar** só apaga os campos e as mensagens. O total de interesses é separado e os dois totais voltam a zero ao recarregar a página.
 
-O arquivo [checker-04.json](checker-04.json) registra as entradas, os resultados esperados e observados e a versão do ambiente. O cenário T13 cobre a integração com os dois cartões da Aula 3.
+## Testes
 
-Para repetir, abra o app com `npm ci` e `npm run dev`. Em outro terminal na pasta do projeto, com o ambiente de verificação preparado, execute `node course/runner.mjs check 04`.
+Os 16 testes do verificador passaram no commit `ce6603e`. O teste T13 também conferiu que marcar interesse nos cartões e registrar sugestões são ações independentes. [Resultado dos testes](checker-04.json)
 
-## Ficha e demonstração individual
-
-O ChatGPT foi usado na implementação, na verificação técnica e neste registro. Para a ficha individual, informe a versão entregue, os testes que você própria executar e os limites do que observou. Exporte a ficha pelo portal e use o canal indicado pelo professor.
-
-Na demonstração, acompanhe o evento `sugestao` do formulário até a atualização do resumo no App. Para demonstrar uma alteração de regra, ajuste o mínimo do título na validação e no rótulo e compare o comportamento na fronteira.
+Para repetir, execute `npm ci` e `npm run dev` na pasta do projeto. Com o ambiente do verificador preparado, abra outro terminal na mesma pasta e execute `node course/runner.mjs check 04`.
