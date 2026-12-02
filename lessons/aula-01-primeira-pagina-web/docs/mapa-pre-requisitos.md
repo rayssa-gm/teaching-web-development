@@ -1,8 +1,8 @@
 # Mapa de pré-requisitos
 
-**Nome:** Raysssa Gabriela Morais
+**Nome:** Rayssa Gabriela Morais
 
-**Equipe:** Rayssa, Kêmilly, Paula, ísis e Glendha
+**Equipe:** Rayssa, Kêmilly, Paula, Ísis e Glendha
 
 **Data:** 25/05/2026
 
