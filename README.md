@@ -31,3 +31,7 @@ Para compilar: `npm run build`. Com o servidor ativo e o ambiente do verificador
 O checker da Missão 04 registra 16 testes PASS em 01/12/2026. O relatório da Aula 05 registra conclusão formativa, não nota oficial. Em 02/12/2026, a estudante confirmou a revisão por pares e realizou a reconstrução guiada da Aula 02 em uma cópia separada, com build final de 18 módulos em 330 ms e conferência visual final. O projeto principal também foi compilado com sucesso (21 módulos em 521 ms). Conforme confirmação da estudante, o professor aceita a ficha da Aula 04 no GitHub e dispensou as duas reflexões da Aula 05. As entregas técnicas das cinco aulas estão registradas. A avaliação e eventual explicação oral permanecem a cargo do professor e da estudante; não há nota oficial inferida dos testes.
 
 [Materiais oficiais](https://github.com/thalesvalente/teaching-web-development) · [Portal da disciplina](https://thalesvalente.github.io/teaching-web-development/)
+
+## Dupla da Aula 02 — Vue e componentes
+
+A atividade de componentização foi desenvolvida em dupla por **Rayssa Gabriela Morais** ([@rayssa-gm](https://github.com/rayssa-gm)) e **Kêmilly Beatriz Castro dos Santos** ([@kemilly-creator](https://github.com/kemilly-creator)). Registro da equipe associado à entrega da Aula 02 neste repositório. A identificação da colega não altera automaticamente o histórico de commits ou o repositório individual dela.
