@@ -235,3 +235,10 @@ A explicação escrita serve de apoio à dupla; não constitui comprovação de 
 ### Confirmação final da dupla
 
 A estudante confirmou que a dupla consegue explicar a árvore de componentes. O registro corresponde à confirmação da estudante, não a uma avaliação oral observada pelo professor. Todos os critérios aplicáveis da definição de pronto da rota npm estão marcados.
+
+## Identificação da dupla
+
+- **Rayssa Gabriela Morais** — [GitHub: rayssa-gm](https://github.com/rayssa-gm)
+- **Kêmilly Beatriz Castro dos Santos** — [GitHub: kemilly-creator](https://github.com/kemilly-creator)
+
+A Aula 02 foi realizada em dupla, conforme identificação informada por Rayssa. O repositório individual de Desenvolvimento Web de Kêmilly é [kemilly-creator/teaching-web-development](https://github.com/kemilly-creator/teaching-web-development). A identificação é um registro de participação na equipe, não uma alteração retroativa da autoria de commits e não substitui a conferência da entrega individual da colega.
