@@ -150,7 +150,7 @@ git log -1 --oneline
 
 ### Evidência da rota npm
 
-- [ ] reconstrução iniciada a partir de `docs/App-monolitico.vue`;
+- [x] reconstrução iniciada a partir de `docs/App-monolitico.vue`;
 - [x] HMR observado;
 - [x] `npm run build` concluído sem erros.
 
@@ -198,4 +198,9 @@ Até lá, **não** é necessário adicionar `props`, `emit`, `ref`, `reactive` o
 
 ## Verificação local — 02/12/2026
 
-Execução no Windows confirmada pela estudante por captura da aplicação: cabeçalho, dois cartões, contador de dois interesses, formulário com uma sugestão registrada, campos limpos e rodapé. O comando `npm run build` retornou sucesso com Vite 8.2.1, 21 módulos transformados e compilação em 521 ms, sem erros apresentados. A estudante confirmou a realização do checklist de revisão junto com outra dupla. A reconstrução prática ainda requer confirmação.
+Execução no Windows confirmada pela estudante por captura da aplicação: cabeçalho, dois cartões, contador de dois interesses, formulário com uma sugestão registrada, campos limpos e rodapé. O comando `npm run build` retornou sucesso com Vite 8.2.1, 21 módulos transformados e compilação em 521 ms, sem erros apresentados. A estudante confirmou a realização do checklist de revisão junto com outra dupla. A reconstrução prática foi realizada posteriormente, conforme registro abaixo.
+
+
+## Conclusão da reconstrução — 02/12/2026
+
+Em uma cópia separada do projeto, a estudante restaurou `docs/App-monolitico.vue`, confirmou a renderização inicial por captura de tela e executou comandos guiados para reconectar AppHeader, ProjectCard e AppFooter progressivamente, removendo os trechos monolíticos correspondentes. Personalizou os textos e confirmou a renderização dos três componentes por captura de tela. O primeiro build processou 18 módulos em 454 ms. Após corrigir a codificação dos textos do cabeçalho e rodapé, o build final processou 18 módulos em 330 ms, sem erros apresentados. A aparência após a última correção não foi conferida por nova captura. A estudante confirmou revisão junto com outra dupla. A explicação oral ao professor não foi verificada. O código principal das aulas posteriores foi preservado.
