@@ -144,7 +144,7 @@ git log -1 --oneline
 - [x] `App.vue` importando e usando os três;
 - [x] pelo menos um texto personalizado em cada componente;
 - [x] interface renderizada corretamente;
-- [ ] árvore de componentes explicável pela dupla — explicação escrita disponível abaixo; demonstração pela dupla ainda não confirmada;
+- [x] árvore de componentes explicável pela dupla — confirmação informada pela estudante;
 - [x] Console sem erros;
 - [x] commit local visível no histórico.
 
@@ -231,3 +231,7 @@ No projeto atual, as aulas seguintes acrescentam duas instâncias do cartão e o
 - `style scoped`: estilos limitados ao componente.
 
 A explicação escrita serve de apoio à dupla; não constitui comprovação de uma apresentação ou avaliação oral. A reconstrução, revisão por pares, HMR, compilação e conferência visual estão registradas nas seções anteriores.
+
+### Confirmação final da dupla
+
+A estudante confirmou que a dupla consegue explicar a árvore de componentes. O registro corresponde à confirmação da estudante, não a uma avaliação oral observada pelo professor. Todos os critérios aplicáveis da definição de pronto da rota npm estão marcados.
