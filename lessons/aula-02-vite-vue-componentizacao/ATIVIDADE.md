@@ -194,3 +194,8 @@ O botão ainda é estático. Na Aula 3 investigaremos:
 - como guardar e atualizar valores da interface.
 
 Até lá, **não** é necessário adicionar `props`, `emit`, `ref`, `reactive` ou `@click` a este projeto.
+
+
+## Verificação local — 02/12/2026
+
+Execução no Windows confirmada pela estudante por captura da aplicação: cabeçalho, dois cartões, contador de dois interesses, formulário com uma sugestão registrada, campos limpos e rodapé. O comando `npm run build` retornou sucesso com Vite 8.2.1, 21 módulos transformados e compilação em 521 ms, sem erros apresentados. A revisão por outra dupla e a reconstrução prática ainda requerem confirmação específica.
