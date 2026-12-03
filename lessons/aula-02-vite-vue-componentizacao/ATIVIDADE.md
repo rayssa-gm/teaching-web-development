@@ -198,4 +198,4 @@ Até lá, **não** é necessário adicionar `props`, `emit`, `ref`, `reactive` o
 
 ## Verificação local — 02/12/2026
 
-Execução no Windows confirmada pela estudante por captura da aplicação: cabeçalho, dois cartões, contador de dois interesses, formulário com uma sugestão registrada, campos limpos e rodapé. O comando `npm run build` retornou sucesso com Vite 8.2.1, 21 módulos transformados e compilação em 521 ms, sem erros apresentados. A revisão por outra dupla e a reconstrução prática ainda requerem confirmação específica.
+Execução no Windows confirmada pela estudante por captura da aplicação: cabeçalho, dois cartões, contador de dois interesses, formulário com uma sugestão registrada, campos limpos e rodapé. O comando `npm run build` retornou sucesso com Vite 8.2.1, 21 módulos transformados e compilação em 521 ms, sem erros apresentados. A estudante confirmou a realização do checklist de revisão junto com outra dupla. A reconstrução prática ainda requer confirmação.
