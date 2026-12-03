@@ -144,7 +144,7 @@ git log -1 --oneline
 - [x] `App.vue` importando e usando os três;
 - [x] pelo menos um texto personalizado em cada componente;
 - [x] interface renderizada corretamente;
-- [ ] árvore de componentes explicável pela dupla;
+- [ ] árvore de componentes explicável pela dupla — explicação escrita disponível abaixo; demonstração pela dupla ainda não confirmada;
 - [x] Console sem erros;
 - [x] commit local visível no histórico.
 
@@ -154,7 +154,7 @@ git log -1 --oneline
 - [x] HMR observado;
 - [x] `npm run build` concluído sem erros.
 
-### Evidência da rota Python
+### Evidência da rota Python (não aplicável — rota npm escolhida)
 
 - [ ] build de referência servido a partir de `dist/`;
 - [ ] diferença entre código-fonte e build explicada;
@@ -206,3 +206,28 @@ Execução no Windows confirmada pela estudante por captura da aplicação: cabe
 Em uma cópia separada do projeto, a estudante restaurou `docs/App-monolitico.vue`, confirmou a renderização inicial por captura de tela e executou comandos guiados para reconectar AppHeader, ProjectCard e AppFooter progressivamente, removendo os trechos monolíticos correspondentes. Personalizou os textos e confirmou a renderização dos três componentes por captura de tela. O primeiro build processou 18 módulos em 454 ms. Após corrigir a codificação dos textos do cabeçalho e rodapé, o build final processou 18 módulos em 330 ms, sem erros apresentados. A captura final confirmou o cabeçalho, cartão e rodapé personalizados, com caracteres especiais exibidos corretamente. A estudante confirmou revisão junto com outra dupla. A explicação oral ao professor não foi verificada. O código principal das aulas posteriores foi preservado.
 
 A revisão por pares foi confirmada pela estudante. A árvore de componentes está documentada acima; a explicação oral não foi observada nesta conferência. A rota Python não se aplica à dupla, que utilizou npm.
+
+## Guia de compreensão da Aula 02
+
+### Fluxo de execução
+
+O `index.html` contém o elemento `#app`. O `src/main.js` inicializa a aplicação Vue e monta o componente principal nesse elemento. O `App.vue` importa e organiza os componentes filhos; cada arquivo em `src/components/` representa uma parte da interface.
+
+### Árvore da reconstrução prática
+
+```text
+App.vue
+├── AppHeader.vue — cabeçalho e identidade
+├── ProjectCard.vue — proposta do projeto
+└── AppFooter.vue — rodapé
+```
+
+No projeto atual, as aulas seguintes acrescentam duas instâncias do cartão e o formulário SuggestionForm. A separação facilita a manutenção e a reutilização sem concentrar todas as responsabilidades no componente principal.
+
+### Anatomia de um SFC
+
+- `template`: estrutura visual do componente.
+- `script setup`: lógica e imports, quando necessários.
+- `style scoped`: estilos limitados ao componente.
+
+A explicação escrita serve de apoio à dupla; não constitui comprovação de uma apresentação ou avaliação oral. A reconstrução, revisão por pares, HMR, compilação e conferência visual estão registradas nas seções anteriores.
