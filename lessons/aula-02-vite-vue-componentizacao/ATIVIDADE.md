@@ -117,12 +117,12 @@ Nem todo componente precisa conter as três regiões. Nesta versão, apenas `App
 
 Para cada componente, verifique:
 
-- [ ] nome coerente com a responsabilidade;
-- [ ] arquivo na pasta `src/components/`;
-- [ ] import correto em `App.vue`;
-- [ ] tag usada no template;
-- [ ] conteúdo visível no navegador;
-- [ ] ausência de erros no Console.
+- [x] nome coerente com a responsabilidade;
+- [x] arquivo na pasta `src/components/`;
+- [x] import correto em `App.vue`;
+- [x] tag usada no template;
+- [x] conteúdo visível no navegador;
+- [x] ausência de erros no Console (verificação técnica de 01/12/2026).
 
 ## 7. Registrar o incremento
 
@@ -162,7 +162,7 @@ git log -1 --oneline
 
 ### Registro da verificação técnica
 
-Em 1º de dezembro de 2026, a versão da Aula 2 publicada no commit `43025ae` foi verificada em uma cópia da atividade. Os três componentes apareceram no Chromium via Vite, o Console ficou sem erros durante o teste e uma alteração temporária no cabeçalho foi aplicada por HMR sem recarregar a página. O comando `npm run build` concluiu com sucesso. A reconstrução original e a explicação oral da dupla permanecem sem registro de verificação.
+Em 1º de dezembro de 2026, a versão da Aula 2 publicada no commit `43025ae` foi verificada em uma cópia da atividade. Os três componentes apareceram no Chromium via Vite, o Console ficou sem erros durante o teste e uma alteração temporária no cabeçalho foi aplicada por HMR sem recarregar a página. O comando `npm run build` concluiu com sucesso. A reconstrução foi verificada posteriormente em 02/12/2026; a explicação oral ao professor não foi verificada.
 
 ## Comparação dos componentes — revisão do código publicado
 
@@ -203,4 +203,6 @@ Execução no Windows confirmada pela estudante por captura da aplicação: cabe
 
 ## Conclusão da reconstrução — 02/12/2026
 
-Em uma cópia separada do projeto, a estudante restaurou `docs/App-monolitico.vue`, confirmou a renderização inicial por captura de tela e executou comandos guiados para reconectar AppHeader, ProjectCard e AppFooter progressivamente, removendo os trechos monolíticos correspondentes. Personalizou os textos e confirmou a renderização dos três componentes por captura de tela. O primeiro build processou 18 módulos em 454 ms. Após corrigir a codificação dos textos do cabeçalho e rodapé, o build final processou 18 módulos em 330 ms, sem erros apresentados. A aparência após a última correção não foi conferida por nova captura. A estudante confirmou revisão junto com outra dupla. A explicação oral ao professor não foi verificada. O código principal das aulas posteriores foi preservado.
+Em uma cópia separada do projeto, a estudante restaurou `docs/App-monolitico.vue`, confirmou a renderização inicial por captura de tela e executou comandos guiados para reconectar AppHeader, ProjectCard e AppFooter progressivamente, removendo os trechos monolíticos correspondentes. Personalizou os textos e confirmou a renderização dos três componentes por captura de tela. O primeiro build processou 18 módulos em 454 ms. Após corrigir a codificação dos textos do cabeçalho e rodapé, o build final processou 18 módulos em 330 ms, sem erros apresentados. A captura final confirmou o cabeçalho, cartão e rodapé personalizados, com caracteres especiais exibidos corretamente. A estudante confirmou revisão junto com outra dupla. A explicação oral ao professor não foi verificada. O código principal das aulas posteriores foi preservado.
+
+A revisão por pares foi confirmada pela estudante. A árvore de componentes está documentada acima; a explicação oral não foi observada nesta conferência. A rota Python não se aplica à dupla, que utilizou npm.
